@@ -1,0 +1,74 @@
+/* 1. Variables */
+:root {
+  --color-primary: #27374d;
+  --color-secondary: #2f6f8f;
+  --color-soft: #f1f5f9;
+}
+
+/* 2. Général */
+html {
+  scroll-behavior: smooth;
+}
+
+.section--soft {
+  background-color: var(--color-soft);
+}
+
+.section-title {
+  text-align: center;
+  color: var(--color-primary);
+}
+
+/* 3. Navigation */
+.main-nav {
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.main-nav__logo {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* 4. En-tête et pied de page */
+.page-hero {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+}
+
+.page-hero__title,
+.page-hero__subtitle {
+  color: #fff;
+}
+
+.page-footer {
+  background-color: var(--color-primary);
+  color: #fff;
+  padding: 2rem 1rem;
+}
+
+.page-footer__link {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* 5. Composants */
+.info-card {
+  height: 100%;
+  border-top: 0.25rem solid var(--color-secondary);
+}
+
+.info-card__date,
+.skill-tag {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+/* 6. Responsive (mobile d'abord : titres plus grands sur grand écran) */
+.page-hero__title {
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 48rem) {
+  .page-hero__title {
+    font-size: 3.5rem;
+  }
+}

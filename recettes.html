@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saveurs de Tunisie</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar main-nav" aria-label="navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item main-nav__logo" href="recettes.html">Saveurs de Tunisie</a>
+        <button class="navbar-burger" type="button" aria-label="menu" aria-expanded="false" data-target="menu">
+          <span></span><span></span><span></span><span></span>
+        </button>
+      </div>
+      <div id="menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="#recettes">Recettes</a>
+          <a class="navbar-item" href="#astuces">Astuces</a>
+          <a class="navbar-item" href="index.html">Mon portfolio</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero is-medium page-hero">
+    <div class="hero-body">
+      <div class="container has-text-centered">
+        <h1 class="title is-1 page-hero__title">Saveurs de Tunisie</h1>
+        <p class="subtitle is-4 page-hero__subtitle">Trois recettes de la cuisine tunisienne</p>
+        <a class="button is-white is-rounded" href="#recettes">Voir les recettes</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="recettes">
+      <div class="container">
+        <h2 class="title section-title">Nos recettes</h2>
+        <div class="columns is-multiline">
+          <div class="column is-one-third-desktop" id="brik">
+            <article class="card info-card">
+              <div class="card-image">
+                <figure class="image is-3by2"><img src="brik.svg" alt="Illustration : Brik à l'œuf"></figure>
+              </div>
+              <div class="card-content content">
+                <h3 class="title is-5">Brik à l'œuf</h3>
+                <h4 class="title is-6">Ingrédients</h4>
+                <ul>
+                  <li>1 feuille de malsouka</li>
+                  <li>1 œuf</li>
+                  <li>Thon, persil et câpres</li>
+                  <li>Sel, poivre, huile</li>
+                  <li>Citron</li>
+                </ul>
+                <h4 class="title is-6">Préparation</h4>
+                <ol>
+                  <li>Mettre la farce sur la feuille et former un creux.</li>
+                  <li>Casser l'œuf au milieu puis plier la feuille.</li>
+                  <li>Frire dans l'huile chaude jusqu'à ce qu'elle soit dorée.</li>
+                  <li>Servir chaud avec du citron.</li>
+                </ol>
+              </div>
+            </article>
+          </div>
+          <div class="column is-one-third-desktop" id="ojja">
+            <article class="card info-card">
+              <div class="card-image">
+                <figure class="image is-3by2"><img src="ojja.svg" alt="Illustration : Ojja aux œufs"></figure>
+              </div>
+              <div class="card-content content">
+                <h3 class="title is-5">Ojja aux œufs</h3>
+                <h4 class="title is-6">Ingrédients</h4>
+                <ul>
+                  <li>4 œufs</li>
+                  <li>4 tomates</li>
+                  <li>2 piments</li>
+                  <li>2 gousses d'ail</li>
+                  <li>Harissa, tabel, sel, huile d'olive</li>
+                </ul>
+                <h4 class="title is-6">Préparation</h4>
+                <ol>
+                  <li>Faire revenir l'ail, la harissa et les épices dans l'huile.</li>
+                  <li>Ajouter les tomates et les piments, puis laisser mijoter.</li>
+                  <li>Casser les œufs dans la sauce.</li>
+                  <li>Couvrir et cuire quelques minutes.</li>
+                </ol>
+              </div>
+            </article>
+          </div>
+          <div class="column is-one-third-desktop" id="salade">
+            <article class="card info-card">
+              <div class="card-image">
+                <figure class="image is-3by2"><img src="mechouia.svg" alt="Illustration : Salade méchouia"></figure>
+              </div>
+              <div class="card-content content">
+                <h3 class="title is-5">Salade méchouia</h3>
+                <h4 class="title is-6">Ingrédients</h4>
+                <ul>
+                  <li>4 piments</li>
+                  <li>3 tomates</li>
+                  <li>1 oignon</li>
+                  <li>2 gousses d'ail</li>
+                  <li>Huile d'olive, sel, tabel, thon</li>
+                </ul>
+                <h4 class="title is-6">Préparation</h4>
+                <ol>
+                  <li>Griller les légumes et l'ail.</li>
+                  <li>Les éplucher puis les hacher.</li>
+                  <li>Ajouter le sel, le tabel et l'huile d'olive.</li>
+                  <li>Garnir avec le thon.</li>
+                </ol>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="astuces">
+      <div class="container">
+        <h2 class="title section-title">Astuces de cuisine</h2>
+        <div class="columns">
+          <div class="column"><div class="box info-card"><h3 class="title is-5">Brik</h3><p>Pliez et mettez la brik dans l'huile rapidement pour éviter de déchirer la feuille.</p></div></div>
+          <div class="column"><div class="box info-card"><h3 class="title is-5">Ojja</h3><p>Dosez la harissa et les piments selon votre goût.</p></div></div>
+          <div class="column"><div class="box info-card"><h3 class="title is-5">Méchouia</h3><p>Couvrez les légumes grillés quelques minutes pour les éplucher plus facilement.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer page-footer">
+    <p class="has-text-centered">Projet réalisé par <a class="page-footer__link" href="index.html">Maha Ghdifi</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
